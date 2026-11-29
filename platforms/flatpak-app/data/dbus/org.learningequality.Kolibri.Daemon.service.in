@@ -1,3 +1,0 @@
-[D-BUS Service]
-Name=@DAEMON_APPLICATION_ID@
-Exec=@KOLIBRI_APP_LIBEXECDIR@/kolibri-daemon --session

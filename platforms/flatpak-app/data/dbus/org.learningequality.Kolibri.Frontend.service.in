@@ -1,3 +1,0 @@
-[D-BUS Service]
-Name=@FRONTEND_APPLICATION_ID@
-Exec=kolibri-gnome

@@ -1,7 +1,0 @@
-{
-    "name" : "kolibri-content-dir",
-    "buildsystem" : "simple",
-    "build-commands" : [
-        "install -d -m 755 ${FLATPAK_DEST}/share/kolibri-content"
-    ]
-}
